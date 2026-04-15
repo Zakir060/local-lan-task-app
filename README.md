@@ -27,7 +27,7 @@ Both people connect to the same backend server over the same Wi-Fi / local netwo
 Example:
 ```sql
 CREATE DATABASE lan_tasks;
-CREATE USER lan_user WITH PASSWORD 'strongpassword';
+CREATE USER your_user WITH PASSWORD 'your_password';
 GRANT ALL PRIVILEGES ON DATABASE lan_tasks TO lan_user;
 ```
 
@@ -66,7 +66,7 @@ npm install
 ### 2. Set backend IP
 Edit `src/config.js`:
 ```js
-export const API_BASE_URL = "http://192.168.1.25:8000";
+export const API_BASE_URL = "http://YOUR_LOCAL_IP:8000";
 ```
 Use the actual local IP of the backend machine.
 
