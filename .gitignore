@@ -1,0 +1,22 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+*.pyc
+
+# Env files
+backend/.env
+
+# Node / Expo
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
